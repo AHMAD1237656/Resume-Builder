@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1 { border-bottom: 2px solid #000; }
+        h3 { margin-top: 15px; }
+    </style>
+</head>
+<body>
+    <h1>{{ resume.name }}</h1>
+    <p>Email: {{ resume.email }} | Phone: {{ resume.phone }}</p>
+    <h3>Education</h3>
+    <p>{{ resume.education }}</p>
+    <h3>Experience</h3>
+    <p>{{ resume.experience }}</p>
+    <h3>Skills</h3>
+    <p>{{ resume.skills }}</p>
+</body>
+</html>

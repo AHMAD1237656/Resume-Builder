@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>My Resumes</h2>
+<ul class="list-group">
+    {% for r in resumes %}
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+            {{ r.name }}
+            <div>
+                <a href="{% url 'preview' r.id %}" class="btn btn-info btn-sm">Preview</a>
+                <a href="{% url 'resume_pdf' r.id %}" class="btn btn-success btn-sm">Download PDF</a>
+            </div>
+        </li>
+    {% empty %}
+        <p>No resumes yet. <a href="{% url 'create_resume' %}">Create one</a></p>
+    {% endfor %}
+</ul>
+{% endblock %}
+`
